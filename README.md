@@ -15,7 +15,9 @@
 [Launch the Football Scouting Explorer](https://1suks.github.io/predicting-the-next-breakout-star/interactive_scouting_explorer.html)
 
 Explore predicted player performance, breakout probabilities, and composite scouting rankings across Europe's top five football leagues.
-[![Interactive Football Scouting Dashboard](images/dashboard_preview.png)](https://1suks.github.io/predicting-the-next-breakout-star/interactive_scouting_explorer.html)
+[![Interactive Football Scouting Dashboard](dashboard_preview.png)](https://1suks.github.io/predicting-the-next-breakout-star/interactive_scouting_explorer.html)
+
+*Click the image above to explore the live scouting dashboard.*
 
 *Click the image above to explore the live scouting dashboard.*
 
@@ -77,7 +79,9 @@ The project follows a complete machine learning workflow:
 14. Interactive dashboard development
 
 ##  Model Performance
-![Model Performance Comparison](images/model_performance.png)
+![Model Performance Comparison](model_performance.png)
+
+*Figure 1. Comparison of predictive model performance.*
 
 *Figure 1. Comparison of predictive model performance.*
 
@@ -111,7 +115,9 @@ A classification threshold of 0.12 was selected using validation data to priorit
 Although identifying breakout players remains challenging, the model provides a preliminary screening mechanism for discovering potential recruitment candidates.
 
 ##  Explainable AI
-![SHAP Feature Importance](images/shap_summary.png)
+![SHAP Feature Importance](shap_summary.png)
+
+*Figure 2. SHAP analysis of the factors influencing model predictions.*
 
 *Figure 2. SHAP analysis of the factors influencing model predictions.*
 
@@ -133,7 +139,9 @@ Feature importance reflects predictive associations, not necessarily causal rela
 ##  Composite Scouting Framework
 ### Top 20 Breakout Prospects
 
-![Top 20 Breakout Prospects](images/top_20_prospects.png)
+![Top 20 Breakout Prospects](top_20_prospects.png)
+
+*Figure 3. Highest-ranked prospects identified by the composite scouting framework.*
 
 *Figure 3. Highest-ranked prospects identified by the composite scouting framework.*
 
