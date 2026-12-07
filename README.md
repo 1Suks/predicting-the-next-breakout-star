@@ -15,6 +15,9 @@
 [Launch the Football Scouting Explorer](https://1suks.github.io/predicting-the-next-breakout-star/interactive_scouting_explorer.html)
 
 Explore predicted player performance, breakout probabilities, and composite scouting rankings across Europe's top five football leagues.
+[![Interactive Football Scouting Dashboard](images/dashboard_preview.png)](https://1suks.github.io/predicting-the-next-breakout-star/interactive_scouting_explorer.html)
+
+*Click the image above to explore the live scouting dashboard.*
 
 ##  Project Overview
 
@@ -74,6 +77,9 @@ The project follows a complete machine learning workflow:
 14. Interactive dashboard development
 
 ##  Model Performance
+![Model Performance Comparison](images/model_performance.png)
+
+*Figure 1. Comparison of predictive model performance.*
 
 ### Regression: Future Player Performance
 
@@ -105,6 +111,9 @@ A classification threshold of 0.12 was selected using validation data to priorit
 Although identifying breakout players remains challenging, the model provides a preliminary screening mechanism for discovering potential recruitment candidates.
 
 ##  Explainable AI
+![SHAP Feature Importance](images/shap_summary.png)
+
+*Figure 2. SHAP analysis of the factors influencing model predictions.*
 
 SHAP analysis was used to investigate the factors influencing model predictions.
 
@@ -122,6 +131,11 @@ These explanations help users understand model predictions rather than relying e
 Feature importance reflects predictive associations, not necessarily causal relationships.
 
 ##  Composite Scouting Framework
+### Top 20 Breakout Prospects
+
+![Top 20 Breakout Prospects](images/top_20_prospects.png)
+
+*Figure 3. Highest-ranked prospects identified by the composite scouting framework.*
 
 The scouting framework combines multiple predictive signals:
 
